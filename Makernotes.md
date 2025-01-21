@@ -2,7 +2,7 @@ I've seen the following tags in the Hasselblad Makernote IFD:
 
 | Tag (hex) | Content | Type | Size | Notes |
 | :-------: | :------ | :--: | ---: | :---- |
-| 0005 | White Balance | long | 1 | The White balance setting: Auto, Cloudy, Daylight, ... For "Custom", I don't know if/where the Kelvin value is stored. |
+| 0005 | White Balance | long | 1 | The White balance setting: Auto, Cloudy, Daylight, ... For "Custom", the Kelvin value and tint do not seem to be stored. |
 | 0007 | unknown | slong | 1 | |
 | 0008 | unknown | slong | 1 | |
 | 000F | unknown | long | 10 | |
