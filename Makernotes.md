@@ -24,5 +24,11 @@ I've seen the following tags in the Hasselblad Makernote IFD:
 | 0045 | unknown | slong | 1 | Always 100? |
 | 0046 | Gain?   | rational | 1 | On X1D, always ISO / 100. On X2D, 1.005 at ISO 64, ... |
 | 0047 | Focus Point | short | 7 | Always 1, x-offset, y-offset, width, height, 0, 0 |
+| 004A | Shutter Type | short | 1 | 0: leaf shutter, 1: electronic shutter |
+| 004B | unknown | undefined | varies | |
+| 0059 | Crop Mode | short | 5 | mode, x-offset, y-offset, width, height |
+| 005A | unknown | undefined | 4096 | |
+| 005B | Release Mode | slong | 1 | 0: Single Shot, 1: Continuous, ... |
+| 005C | Release Count | slong | 1 | Count within exposure or focus bracket sequence |
 
 **To be continued...**
