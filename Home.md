@@ -13,3 +13,5 @@
 
 The goal is to display all the information the camera records. 
 Help by [[providing sample data|Providing Sample Data]].
+
+Undecoded metadata [[by subject|Undecoded Metadata]], [[by tag|Makernotes]].
