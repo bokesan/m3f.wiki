@@ -1,26 +1,28 @@
 I've seen the following tags in the Hasselblad Makernote IFD:
 
-#### 0x0005
-
-This is the white balance setting. For "Custom", I don't know if/where the Kelvin value is stored.
-
-#### 0x0007, 0x0008
-
-Unknown. One signed 32-bit value.
-
-#### 0x000F
-
-Unknown. 10 32-bit values.
-
-#### 0x0011, 0x0012
-
-Unknown. One 32-bit value.
-
-#### 0x0013
-
-Contains the Raw quality and other things.
-
-Two 32-bit values. Single bits and ranges of bits are used.
-The second value divided by 512 is the quality (14 or 16 bit).
+| Tag (hex) | Content | Type | Size | Notes |
+| :-------: | :------ | :--: | ---: | :---- |
+| 0005 | White Balance | long | 1 | The White balance setting: Auto, Cloudy, Daylight, ... For "Custom", I don't know if/where the Kelvin value is stored. |
+| 0007 | unknown | slong | 1 | |
+| 0008 | unknown | slong | 1 | |
+| 000F | unknown | long | 10 | |
+| 0011 | unknown | long | 1 | |
+| 0012 | unknown | long | 1 | |
+| 0013 | Quality? | long | 2 | Contains the Raw quality and other things. Two 32-bit values. Single bits and ranges of bits are used. Bit 12 (0x1000) in the first value signifies HNNR. The second value divided by 512 is the quality (14 or 16 bit). |
+| 0014 | unknown | long | 1 | |
+| 0015 | Model | ascii | * | Seems to be identical to standard TIFF Tag 0x0110. |
+| 0016 | unknown | long | 1 | |
+| 0017 | unknown | undefined | 17 | The second byte is 2 in MF, and 0x42 in AF mode. |
+| 0018 | unknown | undefined | 17 | |
+| 0019 | unknown | undefined | 512 | Often begins with the characters "GAIN" |
+| 001E | unknown | long | 1 | |
+| 0030 | unknown | short | 2 | |
+| 0031 | unknown | short | 2 | |
+| 0033 | unknown | undefined | 17 | |
+| 0036 | unknown | rational | 12 | Always contains the values 0.25, 0.00003051851, 1 repeated 4 times. |
+| 0042 | unknown | undefined | 1024  | |
+| 0045 | unknown | slong | 1 | Always 100? |
+| 0046 | Gain?   | rational | 1 | On X1D, always ISO / 100. On X2D, 1.005 at ISO 64, ... |
+| 0047 | Focus Point | short | 7 | Always 1, x-offset, y-offset, width, height, 0, 0 |
 
 **To be continued...**
