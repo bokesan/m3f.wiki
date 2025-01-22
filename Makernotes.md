@@ -28,7 +28,11 @@ I've seen the following tags in the Hasselblad Makernote IFD:
 | 004B | unknown | undefined | varies | |
 | 0059 | Crop Mode | short | 5 | mode, x-offset, y-offset, width, height |
 | 005A | unknown | undefined | 4096 | |
-| 005B | Release Mode | slong | 1 | 0: Single Shot, 1: Continuous, ... |
+| 005B | Drive Mode | slong | 1 | 0: Single Shot, 1: Continuous, ... |
 | 005C | Release Count | slong | 1 | Count within exposure or focus bracket sequence |
-
-**To be continued...**
+| 005D | unknown | slong | 1 | |
+| 005E | unknown | short | 1 | Full Auto: 5E == 2, 5F == 0 |
+| 005F | unknown | byte | 1 | except for Full Auto, inverse of 4A |
+| 0060 | unknown | ascii | * | Looks like a serial number, e.g. "5EGZLBA00400SR" |
+| 0061 | Lens Serial Number | ascii | * | |
+| 0063 | Exact Exposure Time | rational | 1 | |
